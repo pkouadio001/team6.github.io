@@ -165,7 +165,7 @@ export default function AccountSettingsPage() {
                 <p style={{ fontSize: 17, color: '#64748B', margin: 0 }}>Manage your personal details</p>
               </div>
               <button
-                onClick={() => { setEditProfile({ ...profile }); setShowEditModal(true); }}
+                onClick={()=> { setEditProfile({ ...profile }); setShowEditModal(true); }}
                 style={{
                   display: 'flex', alignItems: 'center', gap: 8,
                   padding: '12px 22px', background: '#2563EB', color: '#FFFFFF',
@@ -231,7 +231,7 @@ export default function AccountSettingsPage() {
                 <p style={{ fontSize: 17, color: '#64748B', margin: 0 }}>Track and manage your medications</p>
               </div>
               <button
-                onClick={() => setShowAddMed(true)}
+                onClick={()=> setShowAddMed(true)}
                 style={{
                   display: 'flex', alignItems: 'center', gap: 8,
                   padding: '12px 22px', background: '#0D9488', color: '#FFFFFF',
@@ -291,7 +291,7 @@ export default function AccountSettingsPage() {
                 </div>
 
                 <button
-                  onClick={() => handleDeleteMed(med.id)}
+                  onClick={()=> handleDeleteMed(med.id)}
                   style={{
                     width: 44, height: 44, border: '2px solid #FCA5A5',
                     borderRadius: 10, background: '#FEF2F2', cursor: 'pointer',
@@ -426,7 +426,7 @@ export default function AccountSettingsPage() {
                   cursor: 'pointer', fontSize: 17, fontWeight: 700,
                   minHeight: 52, transition: 'background 0.2s',
                 }}
-              >
+               aria-label={savedSettings ? 'Settings Saved!' : 'Save Settings'}>
                 <Settings size={20} />
                 {savedSettings ? 'Settings Saved!' : 'Save Settings'}
               </button>

@@ -95,6 +95,7 @@ export function AppointmentsPage() {
                 transform: 'translateY(-50%)', color: '#9CA3AF',
               }} />
               <input
+                aria-label="Search appointments"
                 placeholder="Search by doctor, specialty, or title..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -147,7 +148,7 @@ export function AppointmentsPage() {
 
         {/* Add Button */}
         <button
-          onClick={() => setShowModal(true)}
+          onClick={()=> setShowModal(true)}
           style={{
             display: 'inline-flex', alignItems: 'center', gap: 8,
             padding: '14px 26px', background: '#2563EB', color: '#fff',
@@ -294,7 +295,7 @@ export function AppointmentsPage() {
                 <Pencil size={18} /> Edit
               </button>
               <button
-                onClick={() => handleDelete(apt.id)}
+                onClick={()=> handleDelete(apt.id)}
                 style={{
                   flex: 1, display: 'flex', alignItems: 'center',
                   justifyContent: 'center', gap: 6,

@@ -122,6 +122,7 @@ export default function MedicationsPage() {
                 transform: 'translateY(-50%)', color: '#9CA3AF',
               }} />
               <input
+                aria-label="Search medications"
                 placeholder="Search by name or category..."
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
@@ -180,7 +181,7 @@ export default function MedicationsPage() {
 
         {/* Add Button */}
         <button
-          onClick={() => setShowModal(true)}
+          onClick={()=> setShowModal(true)}
           style={{
             display: 'inline-flex', alignItems: 'center', gap: 8,
             padding: '14px 26px', background: '#16A34A', color: '#fff',
@@ -292,7 +293,7 @@ export default function MedicationsPage() {
                 <Pencil size={18} /> Edit
               </button>
               <button
-                onClick={() => handleDelete(med.id)}
+                onClick={()=> handleDelete(med.id)}
                 style={{
                   flex: 1, display: 'flex', alignItems: 'center',
                   justifyContent: 'center', gap: 6,

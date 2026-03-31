@@ -110,7 +110,7 @@ export function MessagesPage() {
           padding: '14px 26px', background: '#7C3AED', color: '#fff',
           border: 'none', borderRadius: 10, cursor: 'pointer',
           fontSize: 16, fontWeight: 700, minHeight: 52,
-        }}>
+        }} aria-label="Compose Message">
           <Edit size={22} /> Compose Message
         </button>
       </div>

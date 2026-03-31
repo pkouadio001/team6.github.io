@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+.vercel
+
+# Generated files
+coverage/
+playwright-report/
+test-results/
+*.bak
+*.bak2
+
+# Temp files
+*.txt
+fix-aria*.mjs
+fix-tests.mjs
+appcontext-out.txt
+failing-tests.txt
+full-results.txt
+last-failures.txt
+test-output.txt

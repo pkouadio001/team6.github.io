@@ -98,7 +98,7 @@ export default function HealthLogPage() {
       {/* CHANGED: padding 11px→14px, font 14→16px, icon 16→20px, minHeight 52px added */}
       <div style={{ maxWidth: 720, margin: '0 auto 28px' }}>
         <button
-          onClick={() => setShowModal(true)}
+          onClick={()=> setShowModal(true)}
           style={{
             display: 'inline-flex', alignItems: 'center', gap: 8,
             padding: '14px 26px', background: '#0D9488', color: '#fff',
