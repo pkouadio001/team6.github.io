@@ -41,7 +41,10 @@ export default function DashboardPage() {
           </div>
         </div>
         <div style={{ display: 'flex', gap: 12 }}>
-          <button onClick={() => navigate('/account-settings')} style={{
+          <button 
+            onClick={() => navigate('/account-settings')}
+            aria-label="Go to account settings"
+            style={{
             display: 'flex', alignItems: 'center', gap: 8,
             padding: '12px 24px', border: '2px solid #E2E8F0',
             borderRadius: 10, background: '#FFFFFF', cursor: 'pointer',
@@ -255,7 +258,7 @@ export default function DashboardPage() {
               border: 'none', borderRadius: 12, cursor: 'pointer',
               fontSize: 18, fontWeight: 700, minHeight: 56,
               display: 'flex', alignItems: 'center', gap: 8,
-            }}>
+            }} aria-label="Call">
               <Phone size={20} /> Call
             </button>
           </div>
@@ -284,7 +287,7 @@ export default function DashboardPage() {
               border: 'none', borderRadius: 12, cursor: 'pointer',
               fontSize: 18, fontWeight: 700, minHeight: 56,
               display: 'flex', alignItems: 'center', gap: 8,
-            }}>
+            }} aria-label="Call">
               <Phone size={20} /> Call
             </button>
           </div>

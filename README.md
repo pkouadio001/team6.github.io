@@ -9,7 +9,7 @@ A Progressive Web Application (PWA) for healthcare management designed for Parki
 
 ## 🌐 Live Deployment
 
-**Deployed URL:** [PASTE YOUR VERCEL URL HERE AFTER DEPLOYMENT]
+**Deployed URL:** https://team6-github-io.vercel.app
 
 **GitHub Repository:** https://github.com/pkouadio001/team6.github.io.git
 
@@ -18,10 +18,12 @@ A Progressive Web Application (PWA) for healthcare management designed for Parki
 ## 🚀 Installation & Setup
 
 ### Prerequisites
+
 - Node.js 18+
 - npm or yarn
 
 ### Build & Test Instructions
+
 ```bash
 # 1. Clone repository
 git clone https://github.com/pkouadio001/team6.github.io.git
@@ -103,6 +105,7 @@ Or click "Use demo credentials" button on sign-in page.
 ---
 
 ## 📁 Project Structure
+
 ```
 my-web-app/
 ├── src/

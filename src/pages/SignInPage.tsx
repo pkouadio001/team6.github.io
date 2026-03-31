@@ -94,6 +94,7 @@ export function SignInPage() {
                   <button
                     type="button"
                     onClick={() => setShowPassword(!showPassword)}
+                    aria-label={showPassword ? "Hide password input" : "Show password input"}
                     className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
                   >
                     {showPassword ? <EyeOff className="w-5 h-5" /> : <Eye className="w-5 h-5" />}
@@ -141,6 +142,7 @@ export function SignInPage() {
               <button
                 type="button"
                 onClick={useDemoAccount}
+                aria-label="Use demo credentials"
                 className="text-sm text-primary-600 hover:text-primary-700 font-medium"
               >
                 Use demo credentials →

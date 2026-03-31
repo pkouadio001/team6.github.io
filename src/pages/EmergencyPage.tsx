@@ -76,12 +76,13 @@ export default function EmergencyPage() {
           borderRadius: 16, padding: 8, marginBottom: 28,
         }}>
           <button style={{
+            
             width: '100%', padding: '26px',
             background: '#DC2626', color: '#fff', border: 'none',
             borderRadius: 12, cursor: 'pointer', fontSize: 26, fontWeight: 800,
             display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 14,
             minHeight: 80,
-          }}>
+          }} aria-label="Call 911 - Emergency">
             <Phone size={28} /> CALL 911 - EMERGENCY
           </button>
           <p style={{ textAlign: 'center', fontSize: 16, color: '#DC2626', fontWeight: 600, margin: '12px 0 6px' }}>
@@ -100,7 +101,7 @@ export default function EmergencyPage() {
           {(['Contacts', 'Medical Info', 'Protocols'] as const).map((tab) => (
             <button
               key={tab}
-              onClick={() => setActiveTab(tab)}
+              onClick={()=> setActiveTab(tab)}
               style={{
                 flex: 1, padding: '14px', border: 'none', borderRadius: 10,
                 cursor: 'pointer', fontSize: 16, fontWeight: activeTab === tab ? 700 : 500,
@@ -174,7 +175,7 @@ export default function EmergencyPage() {
                 </div>
               </div>
               <button
-                onClick={() => setShowModal(true)}
+                onClick={()=> setShowModal(true)}
                 style={{
                   display: 'inline-flex', alignItems: 'center', gap: 8,
                   padding: '14px 24px', background: '#16A34A', color: '#fff',
@@ -218,21 +219,22 @@ export default function EmergencyPage() {
                       fontSize: 16, fontWeight: 700,
                       display: 'flex', alignItems: 'center', justifyContent: 'center',
                       gap: 8, marginBottom: 12, minHeight: 52,
-                    }}>
+                    }} aria-label="Call contact">
                       <Phone size={18} /> Call Now
                     </button>
 
                     <div style={{ display: 'flex', gap: 8 }}>
-                      <button style={{
-                        flex: 1, padding: '10px', border: '1px solid #E2E8F0',
-                        borderRadius: 10, background: '#fff', cursor: 'pointer',
-                        display: 'flex', alignItems: 'center', justifyContent: 'center',
-                        color: '#64748B', minHeight: 44,
+                      <button aria-label="Edit contact" style={{
+                       flex: 1, padding: '10px', border: '1px solid #E2E8F0',
+                       borderRadius: 10, background: '#fff', cursor: 'pointer',
+                       display: 'flex', alignItems: 'center', justifyContent: 'center',
+                       color: '#64748B', minHeight: 44,
                       }}>
                         <Pencil size={18} />
                       </button>
                       <button
-                        onClick={() => handleDelete(c.id)}
+                        aria-label="Delete contact"
+                        onClick={()=> handleDelete(c.id)}
                         style={{
                           flex: 1, padding: '10px', border: '1px solid #FECDD3',
                           borderRadius: 10, background: '#FFF1F2', cursor: 'pointer',
